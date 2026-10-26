@@ -1,0 +1,46 @@
+schema_version = "1.4"
+artifacts = ["/app/waveinv"]
+
+[task]
+name = "afterquery/wave-inverse-repair"
+version = "1.0.0"
+description = "Repair a scientific-computing package that jointly solves a nonlinear travel-time inverse problem, sensor clock calibration, constrained observation association, and clutter rejection from noisy synthetic data."
+authors = [{ name = "Yasharth Singh", email = "yasharthsingh1777@gmail.com" }]
+keywords = ["inverse-problems", "scientific-computing", "nonlinear-least-squares", "data-association", "numerical-optimization"]
+
+[metadata]
+author_name = "Yasharth Singh"
+author_email = "yasharthsingh1777@gmail.com"
+author_organization = "Independent Researcher"
+author_profile = "N/A"
+conflicts_of_interest = "None"
+domain = "mathematical-sciences"
+field = "applied-mathematics"
+subfield = "Nonlinear inverse problems and constrained numerical estimation"
+category = "Science"
+subcategory = "Applied Mathematics & Scientific Computing"
+tags = ["inverse-problems", "scientific-computing", "robust-estimation", "constrained-assignment", "nonlinear-optimization"]
+expert_time_estimate_hours = 8.0
+relevant_experience = "Numerical computing and optimization for coupled estimation problems; deterministic scientific simulation; synthetic-data validation; and Docker-based benchmark verification."
+difficulty_explanation = "The task uses disclosed, seeded synthetic travel-time observations. Source reconstruction, sensor offset, sensor drift, observation association, missing observations, and clutter must be solved as one coupled inverse problem. Each component changes the residual structure seen by the others, while the one-observation-per-source-per-sensor/mode constraint makes independent greedy attachment globally inconsistent. Applied mathematicians, scientific-computing researchers, inverse-problem specialists, and numerical software engineers work on this class of coupled calibration and reconstruction problem. The difficulty comes from nonlinear numerical inference, robustness, and global consistency rather than hidden conventions, unavailable information, excessive file volume, or artificial waiting time."
+solution_explanation = "The reference implementation treats the supplied source seeds and provisional labels as initialization rather than truth. It alternates globally constrained sensor/mode association with robust joint nonlinear estimation of source coordinates, depth, emission time, and every non-anchor sensor's clock offset and linear drift. Observations that are not supported by the current model remain clutter. The method iterates until the state and assignments stabilize. This is one valid numerical construction, not a claim that the optimization problem has a mathematically unique global optimum."
+verification_explanation = "The verifier runs in a separate no-network container. Deterministic hidden cases are regenerated from sealed seeds, and the generator independently retains latent source parameters, sensor clock parameters, and observation provenance. Candidate behavior is exercised through the documented Python API and CLI. The verifier checks exact schema and observation accounting, the sensor/mode uniqueness invariant, finite output, published numerical recovery tolerances, association and clutter quality, the exact anchor gauge, semantic determinism, and per-invocation runtime. Reference-solver output is never used as ground truth."
+
+[verifier]
+timeout_sec = 1800.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 7200.0
+os = "linux"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

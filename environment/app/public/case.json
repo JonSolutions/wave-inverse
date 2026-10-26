@@ -1,0 +1,527 @@
+{
+  "anchor_sensor_id": "SEN00",
+  "bounds": {
+    "depth_km": [
+      1.0,
+      20.0
+    ],
+    "drift_ppm": [
+      -150.0,
+      150.0
+    ],
+    "offset_s": [
+      -0.8,
+      0.8
+    ],
+    "origin_time_s": [
+      0.0,
+      3600.0
+    ],
+    "x_km": [
+      0.0,
+      50.0
+    ],
+    "y_km": [
+      0.0,
+      50.0
+    ]
+  },
+  "observations": [
+    {
+      "id": "OBS0009",
+      "initial_source_id": "SRC00",
+      "mode": "fast",
+      "observed_time_s": 1933.0370180772406,
+      "sensor_id": "SEN05",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0021",
+      "initial_source_id": "SRC01",
+      "mode": "fast",
+      "observed_time_s": 1936.4994121573832,
+      "sensor_id": "SEN04",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0012",
+      "initial_source_id": "SRC00",
+      "mode": "slow",
+      "observed_time_s": 1932.7976910188306,
+      "sensor_id": "SEN06",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0000",
+      "initial_source_id": "SRC00",
+      "mode": "fast",
+      "observed_time_s": 1934.7296479085398,
+      "sensor_id": "SEN00",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0006",
+      "initial_source_id": "SRC00",
+      "mode": "fast",
+      "observed_time_s": 1932.8045543126111,
+      "sensor_id": "SEN03",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0008",
+      "initial_source_id": "SRC00",
+      "mode": "fast",
+      "observed_time_s": 1936.0820032371635,
+      "sensor_id": "SEN04",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0027",
+      "initial_source_id": "SRC02",
+      "mode": "fast",
+      "observed_time_s": 2993.0122524696367,
+      "sensor_id": "SEN00",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0037",
+      "initial_source_id": "SRC02",
+      "mode": "slow",
+      "observed_time_s": 2997.049720621197,
+      "sensor_id": "SEN05",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0010",
+      "initial_source_id": "SRC00",
+      "mode": "slow",
+      "observed_time_s": 1935.5826792257726,
+      "sensor_id": "SEN05",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0003",
+      "initial_source_id": "SRC00",
+      "mode": "slow",
+      "observed_time_s": 1940.1940528502362,
+      "sensor_id": "SEN01",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0023",
+      "initial_source_id": "SRC01",
+      "mode": "fast",
+      "observed_time_s": 1940.6593940822843,
+      "sensor_id": "SEN05",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0043",
+      "initial_source_id": "SRC03",
+      "mode": "slow",
+      "observed_time_s": 3004.0635611011962,
+      "sensor_id": "SEN01",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0011",
+      "initial_source_id": "SRC00",
+      "mode": "fast",
+      "observed_time_s": 1931.4175901977053,
+      "sensor_id": "SEN06",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0030",
+      "initial_source_id": "SRC02",
+      "mode": "slow",
+      "observed_time_s": 2997.0772906770508,
+      "sensor_id": "SEN01",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0048",
+      "initial_source_id": "SRC03",
+      "mode": "fast",
+      "observed_time_s": 2999.150720565126,
+      "sensor_id": "SEN04",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0025",
+      "initial_source_id": "SRC01",
+      "mode": "fast",
+      "observed_time_s": 1940.1079056623241,
+      "sensor_id": "SEN06",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0050",
+      "initial_source_id": "SRC03",
+      "mode": "slow",
+      "observed_time_s": 3003.447897487632,
+      "sensor_id": "SEN05",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0016",
+      "initial_source_id": "SRC01",
+      "mode": "slow",
+      "observed_time_s": 1942.4521130468145,
+      "sensor_id": "SEN01",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0018",
+      "initial_source_id": "SRC01",
+      "mode": "slow",
+      "observed_time_s": 1938.6687680577531,
+      "sensor_id": "SEN02",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0049",
+      "initial_source_id": "SRC03",
+      "mode": "slow",
+      "observed_time_s": 3001.7767020886754,
+      "sensor_id": "SEN04",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0024",
+      "initial_source_id": "SRC01",
+      "mode": "slow",
+      "observed_time_s": 1945.3511785415913,
+      "sensor_id": "SEN05",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0020",
+      "initial_source_id": "SRC01",
+      "mode": "slow",
+      "observed_time_s": 1943.3122823646756,
+      "sensor_id": "SEN03",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0047",
+      "initial_source_id": "SRC03",
+      "mode": "slow",
+      "observed_time_s": 3001.474558527115,
+      "sensor_id": "SEN03",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0052",
+      "initial_source_id": "SRC03",
+      "mode": "slow",
+      "observed_time_s": 3000.975178470354,
+      "sensor_id": "SEN06",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0002",
+      "initial_source_id": "SRC00",
+      "mode": "fast",
+      "observed_time_s": 1935.8229134481958,
+      "sensor_id": "SEN01",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0032",
+      "initial_source_id": "SRC02",
+      "mode": "slow",
+      "observed_time_s": 2995.7082722848463,
+      "sensor_id": "SEN02",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0040",
+      "initial_source_id": "SRC03",
+      "mode": "fast",
+      "observed_time_s": 2999.7685056498067,
+      "sensor_id": "SEN00",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0044",
+      "initial_source_id": "SRC03",
+      "mode": "fast",
+      "observed_time_s": 3000.2234285924046,
+      "sensor_id": "SEN02",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0017",
+      "initial_source_id": "SRC01",
+      "mode": "fast",
+      "observed_time_s": 1936.9043412655171,
+      "sensor_id": "SEN02",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0015",
+      "initial_source_id": "SRC01",
+      "mode": "fast",
+      "observed_time_s": 1939.0650776967202,
+      "sensor_id": "SEN01",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0039",
+      "initial_source_id": "SRC02",
+      "mode": "slow",
+      "observed_time_s": 2994.2814752140894,
+      "sensor_id": "SEN06",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0029",
+      "initial_source_id": "SRC02",
+      "mode": "fast",
+      "observed_time_s": 2993.811028310679,
+      "sensor_id": "SEN01",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0001",
+      "initial_source_id": "SRC00",
+      "mode": "slow",
+      "observed_time_s": 1938.3764480074274,
+      "sensor_id": "SEN00",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0022",
+      "initial_source_id": "SRC01",
+      "mode": "slow",
+      "observed_time_s": 1938.1031333783615,
+      "sensor_id": "SEN04",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0013",
+      "initial_source_id": "SRC01",
+      "mode": "fast",
+      "observed_time_s": 1940.3480668227382,
+      "sensor_id": "SEN00",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0046",
+      "initial_source_id": "SRC03",
+      "mode": "fast",
+      "observed_time_s": 2998.9969972885237,
+      "sensor_id": "SEN03",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0014",
+      "initial_source_id": "SRC01",
+      "mode": "slow",
+      "observed_time_s": 1944.7072360744828,
+      "sensor_id": "SEN00",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0007",
+      "initial_source_id": "SRC00",
+      "mode": "slow",
+      "observed_time_s": 1935.049891720386,
+      "sensor_id": "SEN03",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0031",
+      "initial_source_id": "SRC02",
+      "mode": "fast",
+      "observed_time_s": 2993.0546184769246,
+      "sensor_id": "SEN02",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0051",
+      "initial_source_id": "SRC03",
+      "mode": "fast",
+      "observed_time_s": 2998.6005486498966,
+      "sensor_id": "SEN06",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0005",
+      "initial_source_id": "SRC00",
+      "mode": "slow",
+      "observed_time_s": 1942.6446692407467,
+      "sensor_id": "SEN02",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0042",
+      "initial_source_id": "SRC03",
+      "mode": "fast",
+      "observed_time_s": 3000.4962678904412,
+      "sensor_id": "SEN01",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0019",
+      "initial_source_id": "SRC01",
+      "mode": "fast",
+      "observed_time_s": 1939.565366460288,
+      "sensor_id": "SEN03",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0004",
+      "initial_source_id": "SRC00",
+      "mode": "fast",
+      "observed_time_s": 1937.294575342603,
+      "sensor_id": "SEN02",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0028",
+      "initial_source_id": "SRC02",
+      "mode": "slow",
+      "observed_time_s": 2995.752696717438,
+      "sensor_id": "SEN00",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0041",
+      "initial_source_id": "SRC03",
+      "mode": "slow",
+      "observed_time_s": 3002.8506888446555,
+      "sensor_id": "SEN00",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0035",
+      "initial_source_id": "SRC02",
+      "mode": "slow",
+      "observed_time_s": 2993.7536595897195,
+      "sensor_id": "SEN04",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0038",
+      "initial_source_id": "SRC02",
+      "mode": "fast",
+      "observed_time_s": 2992.1017343595126,
+      "sensor_id": "SEN06",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0033",
+      "initial_source_id": "SRC02",
+      "mode": "fast",
+      "observed_time_s": 2992.4112966520156,
+      "sensor_id": "SEN03",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0034",
+      "initial_source_id": "SRC02",
+      "mode": "slow",
+      "observed_time_s": 2994.7069190452694,
+      "sensor_id": "SEN03",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0026",
+      "initial_source_id": "SRC01",
+      "mode": "slow",
+      "observed_time_s": 1944.4167325903204,
+      "sensor_id": "SEN06",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0045",
+      "initial_source_id": "SRC03",
+      "mode": "slow",
+      "observed_time_s": 3003.5207853201327,
+      "sensor_id": "SEN02",
+      "sigma_s": 0.008
+    },
+    {
+      "id": "OBS0036",
+      "initial_source_id": "SRC02",
+      "mode": "fast",
+      "observed_time_s": 2993.700203862672,
+      "sensor_id": "SEN05",
+      "sigma_s": 0.008
+    }
+  ],
+  "reference_time_s": 1800.0,
+  "sensors": [
+    {
+      "id": "SEN00",
+      "x_km": 5.0,
+      "y_km": 5.0
+    },
+    {
+      "id": "SEN01",
+      "x_km": 31.05798266577528,
+      "y_km": 46.978388052602185
+    },
+    {
+      "id": "SEN02",
+      "x_km": 1.3200880600633291,
+      "y_km": 41.89945559347758
+    },
+    {
+      "id": "SEN03",
+      "x_km": 33.66844090414539,
+      "y_km": 27.836551248797143
+    },
+    {
+      "id": "SEN04",
+      "x_km": 5.740748248761446,
+      "y_km": 37.21153006538364
+    },
+    {
+      "id": "SEN05",
+      "x_km": 42.83863429152541,
+      "y_km": 28.240505979607217
+    },
+    {
+      "id": "SEN06",
+      "x_km": 26.621641075687137,
+      "y_km": 11.28619014321805
+    }
+  ],
+  "source_seeds": [
+    {
+      "depth_km": 8.520670426001946,
+      "id": "SRC00",
+      "origin_time_s": 1930.2667048225915,
+      "x_km": 33.60969794552219,
+      "y_km": 12.686477776887681
+    },
+    {
+      "depth_km": 15.3636825624509,
+      "id": "SRC01",
+      "origin_time_s": 1933.8641284422554,
+      "x_km": 8.924665657435646,
+      "y_km": 38.20593829268042
+    },
+    {
+      "depth_km": 3.211153725495364,
+      "id": "SRC02",
+      "origin_time_s": 2988.875528815505,
+      "x_km": 16.30571642063994,
+      "y_km": 22.939670686123144
+    },
+    {
+      "depth_km": 14.4835299769918,
+      "id": "SRC03",
+      "origin_time_s": 2995.5499803438165,
+      "x_km": 13.528057793850131,
+      "y_km": 23.657211977683303
+    }
+  ],
+  "speeds_km_s": {
+    "fast": 6.0,
+    "slow": 3.5
+  }
+}
